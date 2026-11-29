@@ -1,8 +1,8 @@
 [Adblock Plus 2.0]
 ! Title: ✅ Curated Adblock List - Allowed
 ! Description: A curated adblock list for allowing sites.
-! Last Modified: 2026-11-25 18:37:07 +11:00
-! Version: 1.0.1.104
+! Last Modified: 2026-11-29 14:26:47 +11:00
+! Version: 1.0.1.105
 ! Expires: 1 days (update frequency)
 ! Licence: MIT
 ! Source: https://github.com/hl2guide/curated-adblock-lists
@@ -11,6 +11,11 @@
 ! Copyright: hl2guide
 
 ! LATEST =======================================================================
+
+! 2026-11-29 14:25:45 +11:00
+@@||intro-skipper.org^$important
+@@||windows-cdn.duck.com^$important
+@@||www.macquarie.com.au^$important
 
 ! 2026-11-25 18:36:51 +11:00
 @@||twinkletray.com^$important
