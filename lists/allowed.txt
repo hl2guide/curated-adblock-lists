@@ -1,8 +1,8 @@
 [Adblock Plus 2.0]
 ! Title: ✅ Curated Adblock List - Allowed
 ! Description: A curated adblock list for allowing sites.
-! Last Modified: 2026-12-09 15:06:23 +11:00
-! Version: 1.0.1.108
+! Last Modified: 2026-12-12 15:57:20 +11:00
+! Version: 1.0.1.109
 ! Expires: 1 days (update frequency)
 ! Licence: MIT
 ! Source: https://github.com/hl2guide/curated-adblock-lists
@@ -11,6 +11,13 @@
 ! Copyright: hl2guide
 
 ! LATEST =======================================================================
+
+! 2026-12-12 15:56:11 +11:00
+@@||aws.futuremark.com^$important
+@@||ndh.org.au^$important
+@@||thunderbird-settings.thunderbird.net^$important
+@@||www.kls-soft.com^$important
+@@||www.wscc-app.com^$important
 
 ! 2026-12-09 15:06:18 +11:00
 @@||arch-linux.ch^$important
@@ -24,14 +31,14 @@
 @@||versioncheck-bg.addons.thunderbird.net^$important
 
 ! 2026-12-08 23:34:21 +11:00
-@@||speedtest01.syd1.spintel.net.au.prod.hosts.ooklaserver.net^$important
 @@||au.edifier.com^$important
-@@||motrix.app^$important
-@@||www.shutterencoder.com^$important
-@@||shed.outlook.acdc.tm.svc.cloud.microsoft^$important
 @@||gamerant.com^$important
+@@||motrix.app^$important
+@@||shed.outlook.acdc.tm.svc.cloud.microsoft^$important
+@@||speedtest01.syd1.spintel.net.au.prod.hosts.ooklaserver.net^$important
 @@||static0.gamerantimages.com^$important
 @@||static1.gamerantimages.com^$important
+@@||www.shutterencoder.com^$important
 
 ! 2026-12-01 17:05:55 +11:00
 @@||api.mp-ironhidegames.com^$important
@@ -44,13 +51,13 @@
 @@||www.macquarie.com.au^$important
 
 ! 2026-11-25 18:36:51 +11:00
-@@||twinkletray.com^$important
-@@||zenmate.com^$important
 @@||bhphotovideo.com^$important
 @@||origin.com^$important
+@@||resources.yubico.com^$important
+@@||twinkletray.com^$important
 @@||www.yubico.com^$important
 @@||wwyk.yubico.com^$important
-@@||resources.yubico.com^$important
+@@||zenmate.com^$important
 
 ! 2026-11-23 20:58:08 +11:00
 @@||aadcdn.msftauthimages.net^$important
@@ -69,22 +76,22 @@
 @@||www.omadanetworks.com^$important
 
 ! 2026-11-19 18:17:51 +11:00
-@@||wan.metrosg.ru^$important
 @@||api-sdk.datadome.co^$important
-@@||mytechmobile.com.au^$important
+@@||i.ebayimg.cn^$important
 @@||mysupport.razer.com^$important
+@@||mytechmobile.com.au^$important
 @@||synapse.razer.com^$important
 @@||tuta.com^$important
-@@||i.ebayimg.cn^$important
-@@||xbaccessories-bhf7bsbfgxdpbrg4.b02.azurefd.net^$important
 @@||unraid.net^$important
+@@||wan.metrosg.ru^$important
 @@||www.openmediavault.org^$important
+@@||xbaccessories-bhf7bsbfgxdpbrg4.b02.azurefd.net^$important
 
-@@||r.delonghi.com^$important
-@@||www.delonghi.com^$important
+@@||assetbank-eu-west-1.s3.eu-west-1.amazonaws.com^$important
 @@||dam.delonghi.com^$important
 @@||library.delonghigroup.com^$important
-@@||assetbank-eu-west-1.s3.eu-west-1.amazonaws.com^$important
+@@||r.delonghi.com^$important
+@@||www.delonghi.com^$important
 
 @@||url2478.gigabyte.com^$important
 
@@ -97,10 +104,10 @@
 
 ! 2026-11-13 20:45:23 +11:00
 @@||haveibeenpwned.com^$important
-@@||www.cyber.gov.au^$important
 @@||projectbluefin.io^$important
 @@||veracrypt.io^$important
 @@||veracrypt.jp^$important
+@@||www.cyber.gov.au^$important
 @@||www.kernel.org^$important
 @@||www.shoppingexpress.com.au^$important
 
@@ -236,7 +243,6 @@
 @@||cfg.cdn.unisdk.easebar.com^$important
 @@||*.proxima.nie.easebar.com^$important
 @@||dns.update.easebar.com^$important
-@@||*.update.easebar.com^$important
 @@||*.update.nieapps.com^$important
 @@||*.gph.easebar.com^$important
 @@||*-ms-prod.easebar.com^$important
@@ -333,7 +339,6 @@
 @@||crlite-records.adtidy.org^$important
 
 ! Music Lyrics Download
-@@||lyrics.paxsenix.org^$important
 
 ! 2026-09-10 18:03:17 +10:00
 @@||api.plainraw.com^$important
@@ -385,7 +390,6 @@
 @@||cdn1.woolworths.media^$important
 @@||www.frugl.com.au^$important
 
-! Banking
 @@||www.bankwest.com.au^$important
 @@||assets.eop.mastercard.com^$important
 @@||www.hsbc.com.au^$important
@@ -894,7 +898,6 @@
 @@||registry.ollama.ai^$important
 @@||dd20bb891979d25aebc8bec07b2b3bbc.r2.cloudflarestorage.com^$important
 
-! Samsung
 @@||samsung-auth.edge.hiyaapi.com^$important
 @@||epdg.epc.mnc002.mcc505.pub.3gppnetwork.org^$important
 
